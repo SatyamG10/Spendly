@@ -1,0 +1,230 @@
+/* Landing page specific styles */
+
+.hero {
+    padding: 6rem 2rem 4rem;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #d4f2e8;
+    color: #047857;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    margin-bottom: 3rem;
+}
+
+.hero-badge::before {
+    content: "●";
+    margin-right: 0.5rem;
+    color: #047857;
+}
+
+.hero-title-container {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.hero-title-line {
+    font-family: var(--font-display);
+    font-size: clamp(3.5rem, 7vw, 5rem);
+    font-weight: 400;
+    line-height: 1;
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 12px;
+}
+
+.hero-title-1 {
+    background: #e0f2fe;
+    color: #1e293b;
+}
+
+.hero-title-2 {
+    background: #d4f2e8;
+    color: #047857;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #64748b;
+    line-height: 1.5;
+    max-width: 650px;
+    margin: 0 auto 3rem auto;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 4rem;
+}
+
+.btn-primary, .btn-secondary {
+    background: #1e293b;
+    color: white;
+    padding: 0.85rem 1.8rem;
+    border-radius: 25px;
+    font-weight: 500;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover, .btn-secondary:hover {
+    background: #0f172a;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.dashboard-mockup {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 550px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}
+
+.mockup-header {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.mockup-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.mockup-dot:nth-child(1) { background: #ef4444; }
+.mockup-dot:nth-child(2) { background: #f59e0b; }
+.mockup-dot:nth-child(3) { background: #10b981; }
+
+.mockup-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-item {
+    text-align: left;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+.stat-value {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 0.25rem;
+}
+
+.stat-change {
+    font-size: 0.8rem;
+    color: #ef4444;
+}
+
+.stat-remaining {
+    font-size: 0.8rem;
+    color: #10b981;
+}
+
+.stat-period {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.mockup-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.category-label {
+    font-size: 0.95rem;
+    color: #1e293b;
+    min-width: 60px;
+    font-weight: 500;
+}
+
+.category-bar {
+    flex: 1;
+    height: 10px;
+    background: #f1f5f9;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.category-progress {
+    height: 100%;
+    border-radius: 6px;
+}
+
+.category-item:nth-child(1) .category-progress {
+    background: #f59e0b;
+    width: 85%;
+}
+
+.category-item:nth-child(2) .category-progress {
+    background: #3b82f6;
+    width: 65%;
+}
+
+.category-item:nth-child(3) .category-progress {
+    background: #8b5cf6;
+    width: 45%;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 4rem 1rem 3rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .mockup-stats {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .dashboard-mockup {
+        padding: 2rem;
+    }
+
+    .hero-title-line {
+        font-size: clamp(2.5rem, 8vw, 3.5rem);
+    }
+}
